@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — PinBot</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fafaf8;
+    --surface: #ffffff;
+    --border: #e8e8e2;
+    --accent: #e60023;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --light: #f4f4f0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  /* Top bar */
+  .topbar {
+    background: var(--text);
+    color: #fff;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .topbar-logo {
+    width: 32px; height: 32px;
+    background: var(--accent);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+  }
+
+  .topbar h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+  }
+
+  .topbar h1 span { color: var(--accent); }
+
+  /* Hero */
+  .hero {
+    background: var(--text);
+    color: #fff;
+    padding: 64px 40px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: '🔒';
+    position: absolute;
+    right: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 120px;
+    opacity: 0.06;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: rgba(230,0,35,0.2);
+    color: #ff6b6b;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 20px;
+  }
+
+  .hero h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    max-width: 600px;
+    margin-bottom: 20px;
+  }
+
+  .hero h2 span { color: var(--accent); }
+
+  .hero p {
+    color: rgba(255,255,255,0.55);
+    font-size: 14px;
+    max-width: 480px;
+  }
+
+  /* Main content */
+  .content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 40px 100px;
+  }
+
+  /* Section */
+  .section {
+    margin-bottom: 56px;
+    padding-bottom: 56px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+
+  .section-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+  }
+
+  .section h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    letter-spacing: -0.3px;
+  }
+
+  .section p {
+    color: #3a3a3a;
+    margin-bottom: 14px;
+    font-size: 15px;
+  }
+
+  .section p:last-child { margin-bottom: 0; }
+
+  /* List */
+  ul.policy-list {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+  }
+
+  ul.policy-list li {
+    padding: 10px 0 10px 24px;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+    color: #3a3a3a;
+    position: relative;
+  }
+
+  ul.policy-list li:last-child { border-bottom: none; }
+
+  ul.policy-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  /* Highlight box */
+  .highlight {
+    background: var(--light);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 18px 22px;
+    margin: 20px 0;
+    font-size: 14px;
+    color: #3a3a3a;
+    line-height: 1.7;
+  }
+
+  /* Contact card */
+  .contact-card {
+    background: var(--text);
+    color: #fff;
+    border-radius: 16px;
+    padding: 32px;
+    margin-top: 20px;
+  }
+
+  .contact-card h4 {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .contact-card p {
+    color: rgba(255,255,255,0.55);
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .contact-card a {
+    color: #ff6b6b;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--border);
+    padding: 24px 40px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  footer strong { color: var(--text); }
+
+  @media (max-width: 600px) {
+    .hero { padding: 40px 24px 60px; }
+    .content { padding: 40px 24px 60px; }
+    .topbar { padding: 14px 24px; }
+    .hero::after { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="topbar-logo">📌</div>
+  <h1>Pin<span>Bot</span></h1>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="hero-tag">Legal</div>
+  <h2>Política de <span>Privacidade</span></h2>
+  <p>Última atualização: maio de 2025 · Versão 1.0</p>
+</div>
+
+<!-- Content -->
+<div class="content">
+
+  <div class="highlight">
+    Este aplicativo é uma ferramenta pessoal de automação que conecta o Mercado Livre e o Pinterest para facilitar a publicação de conteúdo de afiliados. Levamos sua privacidade a sério e esta política descreve como tratamos suas informações.
+  </div>
+
+  <!-- 1 -->
+  <div class="section">
+    <div class="section-num">01</div>
+    <h3>Quem somos</h3>
+    <p>O <strong>PinBot</strong> é uma ferramenta de automação desenvolvida para afiliados do Mercado Livre que desejam publicar links de produtos no Pinterest de forma automatizada.</p>
+    <p>Este aplicativo é de uso pessoal/individual e não coleta, armazena ou comercializa dados de terceiros.</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="section">
+    <div class="section-num">02</div>
+    <h3>Quais dados utilizamos</h3>
+    <p>Para o funcionamento do aplicativo, são utilizados:</p>
+    <ul class="policy-list">
+      <li><strong>Access Token do Pinterest:</strong> fornecido pelo próprio usuário, utilizado exclusivamente para autenticar e publicar pins em sua conta. Não é armazenado em servidores externos.</li>
+      <li><strong>Links de afiliado do Mercado Livre:</strong> inseridos manualmente pelo usuário. São utilizados apenas para buscar informações públicas do produto (título, imagem, preço) e criar os pins.</li>
+      <li><strong>Informações públicas dos produtos:</strong> título, imagem e preço exibidos publicamente nas páginas do Mercado Livre. Nenhum dado privado é acessado.</li>
+    </ul>
+  </div>
+
+  <!-- 3 -->
+  <div class="section">
+    <div class="section-num">03</div>
+    <h3>Como usamos os dados</h3>
+    <p>Os dados são utilizados exclusivamente para:</p>
+    <ul class="policy-list">
+      <li>Autenticar o usuário na API do Pinterest</li>
+      <li>Buscar informações públicas dos produtos do Mercado Livre</li>
+      <li>Criar e publicar pins no Pinterest do próprio usuário</li>
+    </ul>
+    <div class="highlight">
+      ⚠️ Nenhum dado é enviado para servidores de terceiros além das APIs oficiais do Pinterest e do Mercado Livre. Tudo é processado localmente no navegador do usuário.
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="section">
+    <div class="section-num">04</div>
+    <h3>Compartilhamento de dados</h3>
+    <p>O PinBot <strong>não compartilha, vende ou transfere</strong> dados pessoais para terceiros.</p>
+    <p>As únicas comunicações externas realizadas pelo aplicativo são:</p>
+    <ul class="policy-list">
+      <li>API oficial do Pinterest (<code>api.pinterest.com</code>) — para publicar os pins</li>
+      <li>Páginas públicas do Mercado Livre — para obter informações dos produtos</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
+  <div class="section">
+    <div class="section-num">05</div>
+    <h3>Armazenamento e segurança</h3>
+    <p>O aplicativo funciona inteiramente no navegador do usuário (<em>client-side</em>). As credenciais inseridas (como o Access Token do Pinterest) <strong>não são armazenadas em nenhum servidor</strong> e são mantidas apenas na sessão ativa do navegador.</p>
+    <p>Ao fechar o navegador ou recarregar a página, as credenciais são descartadas automaticamente.</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="section">
+    <div class="section-num">06</div>
+    <h3>Seus direitos</h3>
+    <p>Como usuário, você tem total controle sobre seus dados:</p>
+    <ul class="policy-list">
+      <li>Pode revogar o acesso do app ao Pinterest a qualquer momento em <strong>Configurações do Pinterest → Segurança → Apps conectados</strong></li>
+      <li>Pode parar de usar o aplicativo a qualquer momento sem nenhuma consequência</li>
+      <li>Nenhum dado seu é retido após o encerramento da sessão</li>
+    </ul>
+  </div>
+
+  <!-- 7 -->
+  <div class="section">
+    <div class="section-num">07</div>
+    <h3>Cookies e rastreamento</h3>
+    <p>O PinBot <strong>não utiliza cookies</strong>, scripts de rastreamento, analytics ou qualquer tecnologia de monitoramento de comportamento do usuário.</p>
+  </div>
+
+  <!-- 8 -->
+  <div class="section">
+    <div class="section-num">08</div>
+    <h3>Alterações nesta política</h3>
+    <p>Esta política pode ser atualizada eventualmente. Em caso de alterações relevantes, a data de "Última atualização" no topo desta página será modificada.</p>
+    <p>Recomendamos verificar esta página periodicamente.</p>
+  </div>
+
+  <!-- 9 -->
+  <div class="section">
+    <div class="section-num">09</div>
+    <h3>Contato</h3>
+    <p>Dúvidas sobre esta política de privacidade? Entre em contato:</p>
+    <div class="contact-card">
+      <h4>PinBot — Suporte</h4>
+      <p>Responderemos o mais breve possível.</p>
+      <a href="mailto:contato@pinbot.app">contato@pinbot.app</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <strong>PinBot</strong> · Política de Privacidade · Versão 1.0 · Maio de 2025<br>
+  <span style="margin-top:4px; display:block;">Este documento está em conformidade com a LGPD (Lei nº 13.709/2018).</span>
+</footer>
+
+</body>
+</html>
